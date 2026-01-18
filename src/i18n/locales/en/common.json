@@ -1,0 +1,9 @@
+{
+  "app": {
+    "title": "My Portfolio OS"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About"
+  }
+}

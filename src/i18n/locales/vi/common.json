@@ -1,0 +1,9 @@
+{
+  "app": {
+    "title": "Hệ điều hành Portfolio"
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "about": "Giới thiệu"
+  }
+}
